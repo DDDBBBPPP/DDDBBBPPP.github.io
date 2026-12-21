@@ -1,6 +1,6 @@
 # Portfolio personal
 
-Soy David Bellón, desarrollador web con formación en Desarrollo de Aplicaciones Web (DAW) y actualmente estudiante de **Inteligencia Artificial y Big Data**.
+Soy David Bellón, desarrollador con formación en Desarrollo de Aplicaciones Web (DAW) y actualmente estudiante de **Inteligencia Artificial y Big Data**.
 
 Este repositorio contiene mi portfolio personal, desarrollado con Angular y TypeScript.
 
