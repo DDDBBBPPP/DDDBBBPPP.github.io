@@ -24,7 +24,7 @@ export const education: Education[] = [
   {
     id: 'cpifp-alan-turing-ia-big-data',
     institution: 'CPIFP Alan Turing',
-    location: 'CPIFP Alan Turing, Málaga',
+    location: 'Campanillas, Málaga',
     titleKey: 'trajectory.education.aiBigData.title',
     periodKey: 'trajectory.education.aiBigData.period',
     descriptionKey: 'trajectory.education.aiBigData.description',
