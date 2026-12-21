@@ -1,59 +1,43 @@
-# Portfolio
+# Portfolio personal
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.1.8.
+Soy David Bellón, desarrollador web con formación en Desarrollo de Aplicaciones Web (DAW) y actualmente estudiante de **Inteligencia Artificial y Big Data**.
 
-## Development server
+Este repositorio contiene mi portfolio personal, desarrollado con Angular y TypeScript.
 
-To start a local development server, run:
+**Nota:** El portfolio todavía no está completamente actualizado y no incluye todos mis proyectos ni mi formación más reciente.
 
-```bash
-ng serve
-```
+## Formación y tecnologías actuales
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Actualmente estoy ampliando mis conocimientos en:
 
-## Code scaffolding
+- **Inteligencia Artificial y Machine Learning:** aprendizaje supervisado, no supervisado, evaluación de modelos y sistemas expertos.
+- **Análisis y visualización de datos:** Python, Pandas, NumPy, Matplotlib, Seaborn y Plotly.
+- **Big Data:** Apache Kafka, procesamiento de datos y arquitecturas de integración.
+- **Bases de datos:** MySQL, PostgreSQL y SQL.
+- **Desarrollo y despliegue:** Angular, FastAPI, Docker, Git y GitHub.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Proyectos destacados
 
-```bash
-ng generate component component-name
-```
+**Observatorio Sísmico**  
+Sistema de recopilación, procesamiento y visualización de datos sísmicos mediante Python, Kafka, FastAPI, PostgreSQL, Angular y Docker.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+**GKonect**  
+Aplicación web desarrollada con Angular, Laravel y MySQL.
 
-```bash
-ng generate --help
-```
+**BookTech**  
+Sistema de gestión de reservas desarrollado con PHP, Twig y MySQL, siguiendo una arquitectura MVC.
 
-## Building
+## Portfolio
 
-To build the project run:
+**Web:** https://dddbbbppp.github.io/
 
-```bash
-ng build
-```
+El portfolio se irá actualizando para incorporar los proyectos y conocimientos adquiridos durante mi formación en Inteligencia Artificial y Big Data.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Ejecución local
 
 ```bash
-ng test
+npm install
+npm start
 ```
 
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Disponible en `http://localhost:4200/`.
